@@ -4,17 +4,17 @@
 class Keyroost < Formula
   desc "Program Token2 Molto2 TOTP tokens and manage FIDO2/OATH/OpenPGP/PIV security keys"
   homepage "https://github.com/framefilter/keyroost"
-  version "0.16.0"
+  version "0.17.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
-    url "https://github.com/framefilter/keyroost/releases/download/v0.16.0/keyroost-v0.16.0-macos-universal2.tar.gz"
-    sha256 "2aa4d05d7099ed4c2b5582d01eb15696590ea1bd5c23699f6bd6a1cd61c57fde"
+    url "https://github.com/framefilter/keyroost/releases/download/v0.17.0/keyroost-v0.17.0-macos-universal2.tar.gz"
+    sha256 "21ecc04ae81eafa6865498134c0682e9c3b5e36e57f84e0751e165775bbda789"
   end
 
   on_linux do
-    url "https://github.com/framefilter/keyroost/releases/download/v0.16.0/keyroost-v0.16.0-linux-x86_64.tar.gz"
-    sha256 "403534f4c14640418e18615126a260b42bee17fccdf5211f6634930dc15313f4"
+    url "https://github.com/framefilter/keyroost/releases/download/v0.17.0/keyroost-v0.17.0-linux-x86_64.tar.gz"
+    sha256 "de82f658c90e7d46d5b3fba6855a8699e34b78a3c56a976bb2ca5a8766e6fb35"
     depends_on "pcsc-lite"
   end
 
